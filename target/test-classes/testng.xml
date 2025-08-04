@@ -1,0 +1,7 @@
+<suite name="Petstore Tests">
+    <test name="Order API Tests">
+        <classes>
+            <class name="tests.OrderTests"/>
+        </classes>
+    </test>
+</suite>

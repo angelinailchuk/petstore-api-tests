@@ -1,0 +1,6 @@
+clients/StoreClient.class
+config/ConfigManager.class
+specs/RestAssuredSpecs.class
+filters/LoggingFilter.class
+models/OrderModel$OrderModelBuilder.class
+models/OrderModel.class
